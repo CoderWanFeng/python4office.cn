@@ -252,11 +252,25 @@ TRACE 是 SkillHub 用来判断一个 Skill 到底好不好用的五维体系，
 
 > **先别追求完美。拍一段正脸视频，写一句真心想说的话，把第一条做出来。**
 
-也可以直接访问 [「晚枫数字人」SkillHub 发布页：https://skillhub.cn/skills/user_bf8c5b73/wanfeng-digital-human](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-digital-human) 了解详情。
+三个入口都在下面，按你用的工具挑一个：
 
-想查看源码或了解具体实现，可以访问「晚枫数字人」GitHub 开源仓库：
+**1. 用 WorkBuddy 的，走这个链接装（本篇说的积分路线就在这条上）**
 
-https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-digital-human
+[晚枫数字人 · WorkBuddy 技能页：https://www.workbuddy.cn/share/asset?shareCode=IGTPKJPACSm6mEPuWOkRjN&sig=6WkK2mrNhyQAEksY](https://www.workbuddy.cn/share/asset?shareCode=IGTPKJPACSm6mEPuWOkRjN&sig=6WkK2mrNhyQAEksY)
+
+点开就是技能详情，按上面「安装只要三步」点安装；不想点链接，就在技能页搜「晚枫数字人」。
+
+**2. 用其他 AI 工具的，走 SkillHub 发布页**
+
+[「晚枫数字人」SkillHub 发布页：https://skillhub.cn/skills/user_bf8c5b73/wanfeng-digital-human](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-digital-human)
+
+发布页上有官方 TRACE 评测报告和安装说明。不想翻页面，把这一句发给你的 Agent 也行：
+
+> 请根据 `https://skillhub.cn/install/skillhub.md`，安装 @user_bf8c5b73/wanfeng-digital-human。
+
+**3. 想看源码或了解具体实现的，GitHub 开源仓库**
+
+[「晚枫数字人」GitHub 开源仓库：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-digital-human](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-digital-human)
 
 ---
 
@@ -283,7 +297,9 @@ https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-digital-
 
 ### 参考链接
 
+- [晚枫数字人 WorkBuddy 技能页：https://www.workbuddy.cn/share/asset?shareCode=IGTPKJPACSm6mEPuWOkRjN&sig=6WkK2mrNhyQAEksY](https://www.workbuddy.cn/share/asset?shareCode=IGTPKJPACSm6mEPuWOkRjN&sig=6WkK2mrNhyQAEksY)
 - [晚枫数字人 SkillHub 发布页：https://skillhub.cn/skills/user_bf8c5b73/wanfeng-digital-human](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-digital-human)
+- [晚枫数字人 GitHub 源码：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-digital-human](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-digital-human)
 - [晚枫数字人 SkillHub 评测报告：https://skillhub.cn/dashboard/evaluation/wanfeng-digital-human?namespace=user_bf8c5b73](https://skillhub.cn/dashboard/evaluation/wanfeng-digital-human?namespace=user_bf8c5b73)
 - [WorkBuddy 官网：https://www.workbuddy.cn](https://www.workbuddy.cn)
 - [MiniMax 开放平台：https://platform.minimaxi.com](https://platform.minimaxi.com)

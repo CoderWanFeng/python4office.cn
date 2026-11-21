@@ -35,6 +35,8 @@ cover: https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=800&h=400&fit
 | 17   | 图灵社区 - AI Python零基础实战营 | https://www.bilibili.com/cheese/play/ss982042944 | AI Python零基础实战营，面向职场人/内容创作者/转行者 | 待补充 | 图灵社区AI编程课程 |
 | 18   | B 站精品课 (晚枫AI实战课程 ep2342243) | https://pan.quark.cn/s/3252b0c315f7 | AI编程 + 自动化办公 + AI工具三合一系统讲解 | 免费试听 | 主站点文中段落广告位 (ep2342243) |
 | 19   | 创客贴 | https://chuangkit.cgref.cn/s/p3kq917nol | AI设计与模板平台 | 待补充 | 待补充 |
+| 20   | 商汤小浣熊（网页版） | https://xiaohuanxiong.com/work/home?utm_source=blmay90 | 商汤AI工作助手，免下载打开即用，数据分析/PPT/文档/知识库 | 待补充 | qqy 11.19 提供；utm_source=blmay90 渠道码必须完整保留 |
+| 21   | 商汤小浣熊（桌面端） | https://xiaohuanxiong.com/download?utm_source=blmay90 | 桌面端，可直接调用本地文件，写代码能力在此端 | 待补充 | 同上；与网页版为同一产品两个入口，三端同账号同步 |
 
 ---
 

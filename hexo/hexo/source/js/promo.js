@@ -12,10 +12,10 @@
   'use strict';
 
   var PROMO = {
-    // ① 顶部公告条 → 公众号文章：DeepSeek 免费用
-    topUrl: 'https://mp.weixin.qq.com/s/tI3W13T1-MvYbSYn3vAQGA',
-    topText: '🎁 DeepSeek 免费用｜薅羊毛攻略，0 成本上手',
-    topCta: '免费查看 →',
+    // ① 顶部公告条 → Loomy（讯飞 AI 工作搭子，cakegrowth 返佣）
+    topUrl: 'https://loomy.cgref.cn/s/j7n6gjje1g',
+    topText: '🤖 免费用 AI，各种大模型都有<span class="promo-top-wide">：Kimi、DeepSeek、千问、GLM、小米 MiMo</span>…',
+    topCta: '免费领 →',
     topStorageKey: 'promo_top_closed_at',
     topCloseDays: 1,
 
@@ -53,6 +53,12 @@
     } catch (e) { return true; }
   }
 
+  // 公告条在窄屏会折成两行，body 下移距离按实测高度给，不依赖 CSS 写死的 padding-top
+  function syncBodyOffset(bar) {
+    if (!bar || bar.style.display === 'none') return;
+    document.body.style.paddingTop = (bar.offsetHeight + 4) + 'px';
+  }
+
   function renderTopBar() {
     if (document.querySelector('.promo-top-bar')) return;
     if (!shouldShowTopBar()) return;
@@ -66,10 +72,13 @@
     document.body.insertBefore(bar, document.body.firstChild);
     document.body.classList.add('promo-top-active');
     bar.style.display = 'block';
+    syncBodyOffset(bar);
+    window.addEventListener('resize', function () { syncBodyOffset(bar); });
 
     bar.querySelector('.promo-close').addEventListener('click', function () {
       bar.style.display = 'none';
       document.body.classList.remove('promo-top-active');
+      document.body.style.paddingTop = '';
       try { localStorage.setItem(PROMO.topStorageKey, Date.now().toString()); } catch (e) {}
     });
   }

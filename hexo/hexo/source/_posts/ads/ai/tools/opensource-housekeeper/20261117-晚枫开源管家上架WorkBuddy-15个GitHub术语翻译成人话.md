@@ -16,11 +16,12 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&auto=fo
 >
 > 所以我把「晚枫开源管家」上架到了 **WorkBuddy**，**免费**。它不是让你学会 Git，而是让 AI 用人话带你走完：找到项目 → 讲清它是干嘛的 → 装好跑起来 → 读懂它 → 改一处、用出效果。
 
-**WorkBuddy 免费获取**：[晚枫开源管家](https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r)（手机扫下方二维码，或点开链接）
+**四个入口，按你的使用方式选，不用全部安装：**
 
-**SkillHub 发布页**：[晚枫开源管家](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper)
-
-**GitHub 源码**：[opensource-housekeeper](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper)
+1. **在 WorkBuddy 里直接安装**：[晚枫开源管家 · WorkBuddy 技能页：https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r](https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r)。已经在用 WorkBuddy 的，点这里按页面提示安装；链接打不开，也可以在技能页搜「晚枫开源管家」。
+2. **给其他支持 Skill 的 AI 工具使用**：[晚枫开源管家 · SkillHub 发布页：https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper)。不限定 WorkBuddy，按发布页说明安装；能否执行操作取决于你的 AI 工具权限。
+3. **想看源码、修改或手动加载**：[晚枫开源管家 · GitHub 源码：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper)。完整的 `SKILL.md` 和参考文档都在这里。
+4. **GitHub 打不开，走国内镜像**：[晚枫开源管家 · AtomGit 源码镜像：https://atomgit.com/CoderWanFeng1/wanfeng-skills/tree/main/skills/opensource-housekeeper](https://atomgit.com/CoderWanFeng1/wanfeng-skills/tree/main/skills/opensource-housekeeper)。这是同一个 Skill 的国内源码入口，下载后按你的 AI 工具要求加载。
 
 <!-- more -->
 
@@ -90,11 +91,19 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&auto=fo
 
 这个 Skill 现在已经上架到 **WorkBuddy**，**免费**，当前版本 v2.0.0，源码也开源（MIT-0 许可）。不用装环境，不用配密钥。
 
-第一步：扫码或点链接把它拿进来。
+第一步：选择适合你的入口安装。用 WorkBuddy 的，点文首的 WorkBuddy 技能链接，或扫下方二维码。
 
 ![晚枫开源管家 Skill 分享二维码](https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261117-opensource-housekeeper-workbuddy-qrcode.png)
 
 *图：晚枫开源管家在 WorkBuddy 的技能分享二维码*
+
+用其他支持 Skill 的 AI 工具，可以走文首的 SkillHub 发布页，也可以把这句发给你的 AI Agent：
+
+```text
+请根据 https://skillhub.cn/install/skillhub.md，安装 @user_bf8c5b73/wanfeng-opensource-housekeeper。
+```
+
+想看源码或手动加载，选 GitHub；GitHub 打不开，选 AtomGit 国内镜像。四个入口选一个即可。
 
 第二步：在对话里把项目地址和你的真实需求丢给它，一句话就行：
 
@@ -192,7 +201,7 @@ GitHub 上那些项目，很多只是某个人半夜解决了一个让自己头�
 
 剩下的，交给它。
 
-**WorkBuddy 免费上架地址**：[晚枫开源管家](https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r)
+**WorkBuddy 免费上架地址**：[晚枫开源管家：https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r](https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r)
 
 用的时候遇到问题，欢迎到 GitHub 提 Issue，也可以在文章下面留言。
 
@@ -200,9 +209,10 @@ GitHub 上那些项目，很多只是某个人半夜解决了一个让自己头�
 
 ### 参考链接
 
-- [晚枫开源管家 · WorkBuddy 分享页](https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r)
-- [晚枫开源管家 · SkillHub 发布页](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper)
-- [晚枫开源管家 · GitHub 源码](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper)
-- [wanfeng-skills 仓库首页（全部 Skill）](https://github.com/CoderWanFeng/wanfeng-skills)
-- [WorkBuddy 官网](https://www.workbuddy.cn/)
-- [WorkBuddy 官方邀请注册](https://www.workbuddy.cn/events/invite?inviteCode=b1m7bevc9r7ma52y)
+- [晚枫开源管家 · WorkBuddy 技能页：https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r](https://www.workbuddy.cn/share/asset?shareCode=VzFsbMIdXah8FqxDwGh7sC&sig=KFPsw8U_-RWvzi-r)
+- [晚枫开源管家 · SkillHub 发布页：https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper)
+- [晚枫开源管家 · GitHub 源码：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper)
+- [晚枫开源管家 · AtomGit 源码镜像：https://atomgit.com/CoderWanFeng1/wanfeng-skills/tree/main/skills/opensource-housekeeper](https://atomgit.com/CoderWanFeng1/wanfeng-skills/tree/main/skills/opensource-housekeeper)
+- [wanfeng-skills 仓库首页（全部 Skill）：https://github.com/CoderWanFeng/wanfeng-skills](https://github.com/CoderWanFeng/wanfeng-skills)
+- [WorkBuddy 官网：https://www.workbuddy.cn/](https://www.workbuddy.cn/)
+- [WorkBuddy 官方邀请注册：https://www.workbuddy.cn/events/invite?inviteCode=b1m7bevc9r7ma52y](https://www.workbuddy.cn/events/invite?inviteCode=b1m7bevc9r7ma52y)
