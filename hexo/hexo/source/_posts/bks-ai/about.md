@@ -29,7 +29,7 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&
 
 **长版**（专题介绍、对外合作沟通）
 
-> 白开水 AI 社区是一个以「让AI知识不烫手」为使命的 AI 实战社区，联合创始人包括程序员晚枫（Python 中国组委会成员、腾讯云创作之星、全网 40 万粉丝自媒体）与昭意（AI 应用实战派）。
+> 白开水 AI 社区是一个以「让AI知识不烫手」为使命的 AI 实战社区，联合创始人包括程序员晚枫（Python 中国组委会成员、腾讯云架构师技术同盟名人堂专家、全网 40 万粉丝自媒体）与昭意（AI 应用实战派）。
 >
 > 社区每月举办多场 AI 直播，围绕 AI 编程、AI 办公自动化、AI 工具实操做分享；线下活动已走进重庆理工大学、西南大学、四川农业大学、四川外国语大学等校园与重庆、成都、郑州、深圳等多个场地，联合腾讯云开发者社区举办过「养虾」大会、OpenClaw 龙虾公开课（重庆站 / 郑州站）、WorkBuddy 开发者沙龙（深圳站、重庆两场）、腾讯云架构师城市沙龙、腾讯云西部架构师峰会等系列活动，晚枫本人也是腾讯云开发者星盟重庆城市合伙人。社区同时运营 AI 工具导航站「白开水 AI 导航」，并推出《30 讲 · AI 编程训练营》《AI Coding 落地实战课 · 企业版》等课程。
 
@@ -141,7 +141,7 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&
 
 | 创始人 | 简介 | 社交平台 |
 |--------|------|----------|
-| **晚枫** | Python 中国组委会成员<br>腾讯云创作之星<br>腾讯云开发者星盟 · 重庆城市合伙人<br>专注AI编程培训 | 📺 [B 站@Python 自动化办公社区](https://space.bilibili.com/259649365)<br>📱 [公众号@白开水 AI](https://mp.weixin.qq.com/s/rJh-vF4GHG1o-8Dehe8wTg)<br>📕 [小红书@程序员晚枫](https://www.xiaohongshu.com/user/profile/611dcb820000000001014aca) |
+| **晚枫** | Python 中国组委会成员<br>腾讯云架构师技术同盟 · 名人堂专家<br>腾讯云架构师成都同盟 · 理事<br>腾讯云开发者星盟 · 重庆城市合伙人<br>Qoder 大使（2025 / 2026）<br>四川外国语大学行业 AI 导师<br>专注AI编程培训 | 📺 [B 站@Python 自动化办公社区](https://space.bilibili.com/259649365)<br>📱 [公众号@白开水 AI](https://mp.weixin.qq.com/s/rJh-vF4GHG1o-8Dehe8wTg)<br>📕 [小红书@程序员晚枫](https://www.xiaohongshu.com/user/profile/611dcb820000000001014aca) |
 | **昭意** | 白开水 AI 社区联创<br>AI 应用实战派 | 📕 [小红书](https://www.xiaohongshu.com/user/profile/652b97f6000000002a036582)<br>📱 [公众号](https://mp.weixin.qq.com/s/QIMImQAQxJz8QDUluzY0Ww) |
 
 ---

@@ -12,7 +12,7 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261119-work
 
 自己做的 Skill，除了分享给朋友，能不能放到 WorkBuddy 里，让别人付费使用？
 
-**可以。我上架的「晚枫自动剪视频-Pro」，截图时后台已有 3 位付费用户，累计收入 26.73 元。**
+**可以。我上架的「[晚枫自动剪视频-Pro](https://www.workbuddy.cn/share/asset?shareCode=l6Db2M9PIgSq7zGj98JuOD&sig=UpntKZbYiI8mJ8uj)」，截图时后台已有 3 位付费用户，累计收入 26.73 元。**
 
 金额不大，但让我高兴的是：自己整理出来的工作方法，真的有人愿意付费。怎么上架、怎么买断或按月收费？这篇按 6 步讲清楚。
 
@@ -119,7 +119,7 @@ Skill 到底是什么？可以把它理解成给 AI 的工作手册。
 
 这里的买断，是该资产的使用权限，不是买走著作权，也不代表用户调用外部模型、接口或算力都免费。按月付费到期后需要续费，具体购买与续费方式看页面提示。
 
-我的「晚枫自动剪视频-Pro」，截图时详情页显示「¥9购买」「9元/无限次」，是一次性付费的实际例子。**9 元是这个技能当时的价格，不是平台统一定价。**
+我的「[晚枫自动剪视频-Pro](https://www.workbuddy.cn/share/asset?shareCode=l6Db2M9PIgSq7zGj98JuOD&sig=UpntKZbYiI8mJ8uj)」，截图时详情页显示「¥9购买」「9元/无限次」，是一次性付费的实际例子。**9 元是这个技能当时的价格，不是平台统一定价。**
 
 ![晚枫自动剪视频-Pro付费详情，显示9元购买及使用示例](https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261119-workbuddy-skill-buyout.jpg)
 
@@ -162,6 +162,7 @@ Skill 到底是什么？可以把它理解成给 AI 的工作手册。
 
 ### 参考链接
 
+- [晚枫自动剪视频-Pro · WorkBuddy 技能页：https://www.workbuddy.cn/share/asset?shareCode=l6Db2M9PIgSq7zGj98JuOD&sig=UpntKZbYiI8mJ8uj](https://www.workbuddy.cn/share/asset?shareCode=l6Db2M9PIgSq7zGj98JuOD&sig=UpntKZbYiI8mJ8uj)
 - [WorkBuddy 开放平台：https://open.workbuddy.cn/](https://open.workbuddy.cn/)
 - [官方入驻与认证指南：https://open.workbuddy.cn/docs/onboarding](https://open.workbuddy.cn/docs/onboarding)
 - [官方技能结构与字段规范：https://open.workbuddy.cn/docs/skill](https://open.workbuddy.cn/docs/skill)
