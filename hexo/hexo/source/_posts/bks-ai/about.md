@@ -13,7 +13,8 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&
 
 **成立时间**：2025 年 12 月  
 **使命**：帮企业研发/数据团队把 AI Coding 和 AI Agent 真正落地为可控、可培训、可评估的团队生产力  
-**活动**：每月 2 场 B 端 AI Coding 落地主题直播，直播账号：[Python自动化办公社区](https://space.bilibili.com/259649365)
+**活动**：每月 2 场 B 端 AI Coding 落地主题直播，直播账号：[Python自动化办公社区](https://space.bilibili.com/259649365)  
+**联系**：想联系我们，去看视频号「程序员晚枫」，账号简介里有联系方式。
 
 ---
 

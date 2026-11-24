@@ -12,26 +12,26 @@
   'use strict';
 
   var PROMO = {
-    // ① 顶部公告条 → Loomy（讯飞 AI 工作搭子，cakegrowth 返佣）
-    topUrl: 'https://loomy.cgref.cn/s/j7n6gjje1g',
-    topText: '🤖 免费用 AI，各种大模型都有<span class="promo-top-wide">：Kimi、DeepSeek、千问、GLM、小米 MiMo</span>…',
-    topCta: '免费领 →',
+    // ① 顶部公告条 → WorkBuddy Skill
+    topUrl: 'https://www.workbuddy.cn/share/asset?shareCode=l6Db2M9PIgSq7zGj98JuOD&sig=UpntKZbYiI8mJ8uj',
+    topText: '📌 AI自动剪视频，视频号/抖音/小红书一键生成',
+    topCta: '立即体验 →',
     topStorageKey: 'promo_top_closed_at',
     topCloseDays: 1,
 
-    // ⑥ 文中段落广告 → 知识星球
-    inlineUrl: 'https://python4office.cn/wechat-group/',
+    // ⑥ 文中段落广告 → 新公众号文章
+    inlineUrl: 'https://mp.weixin.qq.com/s/vT9dkKaTr0ZbDVZfj2CLLg',
     inlineEvery: 5,
     inlineMax: 1,
     inlineMinParas: 5,
     inlineVariants: [
-      { icon: '🤖', text: '<strong>免费用 AI 大模型</strong>：我把薅过的免费方法都整理在这，帮你省订阅费。', btn: '免费加入 →' }
+      { icon: '🤖', text: '免费用 AI，各种大模型都有：Kimi、DeepSeek、千问、GLM、小米 MiMo…', btn: '免费领 →' }
     ],
 
     // ② 文末 CTA → LibTV（视频创作工具，cakegrowth 返佣）
     footerUrl: 'https://libtv.cgref.cn/s/9omkl4jn4d',
     footerTitle: '想做视频号 / 抖音 / 小红书？',
-    footerDesc: 'AI 帮你一键生成，不用学剪辑，免费试用 3 次。',
+    footerDesc: 'AI帮你一键生成，不用学剪辑，免费试用 3 次。',
     footerBtn: '免费试用 →'
   };
 
