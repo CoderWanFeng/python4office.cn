@@ -16,7 +16,7 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261121-mogr
 
 前几天我做了条视频推荐它，"免费用 AI"这件事，大家是真的有需求。但评论区还是有人说不知道、没听过。所以这篇把视频里没展开的写全。
 
-**网友也是神评论，没点文化还看不懂。**
+**网友也是神评论：这个梗没点文化还真看不懂。**
 ![网友神评论截图：调侃 Loomy 名字谐音「撸米」，作者赞过，程序员晚枫回复大笑表情](https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261122-loomy-netizen-comment.png)
 
 
@@ -104,4 +104,4 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261121-mogr
 - [每月"白嫖"200 美元？Qoder 国际版 Ultra 免费用，亲测有效](https://mp.weixin.qq.com/s/A28lNyRugQEJrZ5Plyq-TQ)
 
 
-正式发文：https://mp.weixin.qq.com/s/vT9dkKaTr0ZbDVZfj2CLLg
+<!-- 正式发文：https://mp.weixin.qq.com/s/vT9dkKaTr0ZbDVZfj2CLLg -->

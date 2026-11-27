@@ -27,6 +27,14 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&
 
 ---
 
+## 看视频认识我
+
+<iframe src="//player.bilibili.com/player.html?bvid=BV11AyUz6EeJ&page=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="100%" height="480"> </iframe>
+
+视频链接：[https://www.bilibili.com/video/BV11AyUz6EeJ/](https://www.bilibili.com/video/BV11AyUz6EeJ/?spm_id_from=333.1387.homepage.video_card.click&vd_source=f8208b6c3b1d83ce5daeb73662c4ad91)
+
+---
+
 ## 我现在在做什么
 
 我做的事情用一句话讲清楚就是：
