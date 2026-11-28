@@ -20,6 +20,16 @@ cover: https://cdn.jsdelivr.net/gh/CoderWanFeng/img-cdn@master/20261123-tokenpla
 
 额度和规则来自官方文档，截图是我自己后台的，这两件事我分开说。
 
+这条我也录成了口播视频，懒得看字的直接点开：
+
+<iframe src="//player.bilibili.com/player.html?bvid=BV1mAyjznE3R&page=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="100%" height="480"> </iframe>
+
+*视频：《AI积分根本不用买：大厂白送3大模型额度｜Token Plan｜腾讯｜WorkBuddy》· B 站 [BV1mAyjznE3R](https://www.bilibili.com/video/BV1mAyjznE3R/)*
+
+🎬 **这条口播视频，是用「晚枫自动剪视频-Pro」自动剪出来的**——画面包装、动效和字幕都由它逐句生成，声音是我本人原声。
+
+> [晚枫自动剪视频-Pro · 电脑浏览器打开，直接用：https://www.workbuddy.cn/share/asset?shareCode=l6Db2M9PIgSq7zGj98JuOD&sig=UpntKZbYiI8mJ8uj](https://www.workbuddy.cn/share/asset?shareCode=l6Db2M9PIgSq7zGj98JuOD&sig=UpntKZbYiI8mJ8uj)
+
 * * *
 
 ## 官方给的是什么：34 款模型，每款 100 万 tokens
