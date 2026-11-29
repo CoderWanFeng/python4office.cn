@@ -163,4 +163,4 @@ LocalSend 这样的工具真正有意思的地方，不是「传得快」，而�
 - [我做了个「开源搭子」skill：零基础也能秒推 GitHub，国内自动切镜像](https://mp.weixin.qq.com/s/V1oSvUbruxXgAUN0uuClVQ)
 - [在 WorkBuddy 里做视频，简单到 3 步就出片](https://mp.weixin.qq.com/s/lU49BY3FjMLeNVQoJRDu5A)
 
-![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/course/261117-ai-beginner-poster-v3.png)
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

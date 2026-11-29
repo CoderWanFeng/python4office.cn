@@ -108,7 +108,7 @@ After three days of real testing, I finally chose Tencent Cloud Coding Plan, mai
 - [Python Programming: Beginner to Practice (3rd Edition)](https://u.jd.com/NGMHz3T)
 - [Excel+Python Quick Data Analysis and Processing](https://u.jd.com/N6MUwXO)
 
-![AI编程课程海报](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/course/261117-ai-beginner-poster-v3.png)
+![AI编程课程海报](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)
 
 **Main Business**: AI Programming Training, Enterprise Internal Training, Technical Consulting
 

@@ -177,7 +177,7 @@ AI 模型不是一个字一个字读你的代码或日志的。它把文字切�
 **科技不高冷，AI 很好用。**
 我是晚枫，关注我，每天带你玩一个 AI 新工具！
 
-![](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/course/261117-ai-beginner-poster-v3.png)
+![](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)
 
 ## 相关阅读
 
