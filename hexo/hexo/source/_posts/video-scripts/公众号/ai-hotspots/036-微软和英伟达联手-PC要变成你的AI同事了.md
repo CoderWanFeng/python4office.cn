@@ -226,3 +226,5 @@ cover: https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&h=400
 💬 **来评论区聊聊**
 
 如果以后电脑能在本地跑 AI，你最希望它先帮你干哪件事？
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

@@ -257,3 +257,5 @@ OpenAI就从一家AI公司，变成了**全球AI基础设施提供商**。
 ---
 
 *作者：程序员晚枫，全网40万+粉丝，6年Python开发经验，python-office 开源项目作者。*
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

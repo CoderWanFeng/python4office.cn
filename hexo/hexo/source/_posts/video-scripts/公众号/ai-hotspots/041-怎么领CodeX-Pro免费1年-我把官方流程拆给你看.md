@@ -124,3 +124,5 @@ cover: https://cdn.pixabay.com/photo/2018/05/04/04/55/technology-3375035_1280.jp
 - [OpenAI内部分享：不懂技术怎么用好 AI？附CodeX官方教程](https://mp.weixin.qq.com/s/x8dvcdf1aUIGhuI_YvzlpA)
 - [Codex 换皮肤攻略，0 基础 3 分钟搞定](https://mp.weixin.qq.com/s/G598Htnb4k2cVyLnWGQPSw)
 - [OpenAI正在疯狂招人！721个岗位在招，非技术也能加入（附中文报名攻略）](https://mp.weixin.qq.com/s/oNpRBeNo-OAFXLMb_xf5Hw)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

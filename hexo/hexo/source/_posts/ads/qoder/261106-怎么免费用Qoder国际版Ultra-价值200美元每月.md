@@ -109,3 +109,5 @@ description: 程序员晚枫第二次成为Qoder大使，国际版一万积分�
 - [分享一个免费用AI的方法](https://mp.weixin.qq.com/s/VReCVOko0mEhc0H5xdV2Ng)
 - [一共600美元！免费使用6个月CodeX Pro](https://mp.weixin.qq.com/s/TVNl4jjJvO-kfOw1sk2Qsg)
 - [腾讯Hy4：发布了是真的，免费用也是真的](https://mp.weixin.qq.com/s/y9ch3zNnVITPxdW_dnjKHA)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

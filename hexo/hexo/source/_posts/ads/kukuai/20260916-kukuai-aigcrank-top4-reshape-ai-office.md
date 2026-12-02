@@ -172,3 +172,5 @@ AI 办公这两年卷得很凶，但**卷的方向不太对**。很多产品在�
 - [百度文库：https://wenku.baidu.com](https://wenku.baidu.com)
 
 - [百度网盘：https://pan.baidu.com](https://pan.baidu.com)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

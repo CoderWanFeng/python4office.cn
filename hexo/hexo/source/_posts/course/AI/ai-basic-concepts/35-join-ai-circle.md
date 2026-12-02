@@ -431,3 +431,5 @@ AI时代，你是一个人，还是一群人？
 
 - **加入社群**：[点击这里报名「晚枫AI学习群」，前3讲免费试听](https://r7up9.xetslk.com/s/1uP5YW)
 - **免费试看**：[网盘链接，免费试看前3讲，先看看适不适合自己](https://pan.quark.cn/s/3252b0c315f7)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

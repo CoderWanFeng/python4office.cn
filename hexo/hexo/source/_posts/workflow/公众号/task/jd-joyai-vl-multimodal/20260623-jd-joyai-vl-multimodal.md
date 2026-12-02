@@ -134,3 +134,5 @@ while True:
 **互动问题**：你们团队有需要实时视觉识别的场景吗？工业质检？智能监控？无障碍辅助？
 
 科技不高冷，AI 很好用。我是程序员晚枫，关注我，下次讲多模态模型的本地部署方法。
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

@@ -176,3 +176,5 @@ cover: https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&auto=for
 如果你还没开始，那——
 
 **趁现在，让一支专业团队替你去研究 AI，把省下的时间和金钱还给你。**
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

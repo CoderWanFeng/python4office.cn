@@ -348,3 +348,5 @@ https://platform.minimaxi.com/subscribe/token-plan
 ---
 
 *本文基于作者真实 Token 使用数据（近 30 天 1.02B token）撰写。*
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

@@ -123,3 +123,5 @@ cover: https://images.unsplash.com/photo-1611162600?w=1200&auto=format&fit=crop
 **互动问题**：你们团队现在用的是什么大模型？选型的标准是什么？
 
 科技不高冷，AI 很好用。我是程序员晚枫，关注我，下次讲模型调优的具体方法。
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)
