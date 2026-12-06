@@ -236,3 +236,7 @@ Skill 会识别你的需求，先确认它理解得对不对，再继续下一�
 - [腾讯 QClaw 刚上了一个「建站搭子」：聊天就能建网站](https://mp.weixin.qq.com/s/phJOGkXHwvaB36onsiqthQ)
 - [日入 1000 后，我把个人网站开源了，手把手带你实现](https://mp.weixin.qq.com/s/3azwYvNCFoCoinyBhmobZg)
 - [WorkBuddy 开发者沙龙重庆第二场：别「问」AI，去「派活」](https://mp.weixin.qq.com/s/ademgQIrsH0MqcX6YeHziQ)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

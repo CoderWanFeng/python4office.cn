@@ -257,6 +257,8 @@ Kimi这种级别的推理模型，放在别的平台，要么按月收费，要�
 - [比AI更可怕的是：你同事已经开始用AI工作了](https://mp.weixin.qq.com/s/f5fb9e08b39d1880924ce34a88bc8cb0)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

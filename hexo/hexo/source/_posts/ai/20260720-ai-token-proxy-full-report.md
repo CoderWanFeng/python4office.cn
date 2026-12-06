@@ -184,3 +184,5 @@ docker run --name one-api -d --restart always \
 ---
 
 > ⚠️ **免责声明**：本文基于公开信息整理，引用来源均来自 2026 年公开报道与学术研究。中转站市场变化极快，文中数据截至 2026 年 7 月，重要决策请经专业人员核验。
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

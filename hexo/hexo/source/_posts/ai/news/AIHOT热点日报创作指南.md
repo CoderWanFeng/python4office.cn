@@ -450,3 +450,7 @@ GLM-5.2 开源、开放权重，编码能力强到 Vercel CEO 主动发推称"�
 **更新日期**：2026-06-22  
 **更新说明**：强化标题 AI 新闻属性，增加每条热点的核心信息、参考链接、晚枫点评、教程推荐度评估。
 **作者**：程序员晚枫 & 枫灵
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

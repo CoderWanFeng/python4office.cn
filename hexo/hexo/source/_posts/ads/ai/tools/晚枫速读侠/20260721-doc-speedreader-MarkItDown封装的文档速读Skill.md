@@ -206,3 +206,7 @@ AI 不用猜结构，直接按 Markdown 标题定位章节，按表格读数据�
 ## 结尾
 
 不是资料太多，是 AI 以前缺一个能让它**读得快、读得准、不浪费 token** 的加速器。
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

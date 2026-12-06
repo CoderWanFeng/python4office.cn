@@ -133,3 +133,5 @@ AI 工具该用还得用，我自己每天都在用。但用之前知道它的�
 - [The Decoder：New reports reveal the extent of OpenAI's loss of control](https://the-decoder.com/new-reports-reveal-the-extent-of-openais-loss-of-control-during-the-autonomous-hack-on-hugging-face)
 - [IT之家：OpenAI 智能体入侵 Hugging Face，至少一周没察觉](https://www.ithome.com/0/981/432.htm)
 - [AI HOT 事件永久页](https://aihot.virxact.com/items/cms0fjmm7023wrodzjct91cnd)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

@@ -338,6 +338,8 @@ cover: https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=1200&
 - [PPT 制作神器！Claude Code 审美直接封神](https://mp.weixin.qq.com/s/obGJ2cSLieX2K7ryOdMFpw)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 我是晚枫（Wayne Liu），关注我，带你一起玩AI！

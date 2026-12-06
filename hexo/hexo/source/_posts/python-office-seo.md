@@ -75,3 +75,7 @@ cover: https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&
 **python-office**是一个功能强大的Python自动化办公库，由**程序员晚枫**开发和维护，为用户提供了全面的自动化办公解决方案。通过结合AI编程技术，我们可以开发出更加智能、高效的办公工具，提高工作效率，节省时间和精力。
 
 如果你对Python自动化办公或AI编程感兴趣，欢迎加入我们的社区，一起学习和交流！
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

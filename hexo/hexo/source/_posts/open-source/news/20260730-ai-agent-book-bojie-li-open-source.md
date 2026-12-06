@@ -130,3 +130,4 @@ cover: https://cdn.pixabay.com/photo/2016/03/26/13/09/notebook-1280538_1280.jpg
 - [作者李博杰个人博客](https://01.me/)
 - [TrendShift：ai-agent-book 登上 GitHub Trending 数据页](https://trendshift.io/repositories/83370)
 
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

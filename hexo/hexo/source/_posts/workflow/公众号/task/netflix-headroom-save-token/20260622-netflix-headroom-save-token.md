@@ -187,3 +187,5 @@ AI 模型不是一个字一个字读你的代码或日志的。它把文字切�
 - [论文被查出AI率40%？我用AI反降AI率，导师直接过了](https://mp.weixin.qq.com/s/z0y3wByLzfI2JRMxAT2wpQ)
 - [7 年前 我写下的梦想，今天一看全都实现了](https://mp.weixin.qq.com/s/rwp02LwBTob4d9XQ03Tr2w)
 - [最全AI Coding Plan和Token购买攻略：大厂价格一站汇总](https://mp.weixin.qq.com/s/Bk6d9bbSh5kSEd9i9dAahw)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

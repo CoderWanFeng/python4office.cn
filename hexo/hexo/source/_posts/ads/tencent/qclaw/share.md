@@ -286,3 +286,7 @@ QClaw 显然走在了正确的路上。
 **你也想体验？点击下方链接，5 分钟开启你的 AI Agent 之旅**：
 
 👉 [https://qclaw.qq.com?channel=6070&share_type=invite-share&invite_code=DlAQAXpt2QsIeltL](https://qclaw.qq.com?channel=6070&share_type=invite-share&invite_code=DlAQAXpt2QsIeltL)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

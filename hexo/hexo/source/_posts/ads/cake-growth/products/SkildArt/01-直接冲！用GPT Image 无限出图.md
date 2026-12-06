@@ -198,6 +198,8 @@ SkildArt内置了3个顶级AI图像模型，7天无限生图：
 - [日入1000后，我把个人网站开源了：拿走代码，你也能跑](https://mp.weixin.qq.com/s/imuuUYYFopkrRlEABUl1IA)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

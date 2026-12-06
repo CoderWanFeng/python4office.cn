@@ -139,3 +139,5 @@ OpenAI 官方说明指出，如果受邀者收到多个推荐邀请，通常只�
 - [OpenAI官方：邀请朋友和同事](https://learn.chatgpt.com/docs/pricing#invite-friends-and-coworkers)
 - [ChatGPT桌面版官方下载](https://chatgpt.com/download/)
 - [OpenAI服务额度条款](https://openai.com/policies/service-credit-terms/)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

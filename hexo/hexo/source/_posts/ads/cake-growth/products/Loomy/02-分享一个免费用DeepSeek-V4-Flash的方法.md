@@ -226,6 +226,8 @@ DeepSeek V4 Flash这种级别的模型，放在别的平台，要么按月收费
 👉 [点击这里试试Loomy：https://loomy.xunfei.cn/?cg_click_id=2056f595-4b32-4372-aa1f-cf23bc9a9689&cgv=j7n6gjje1g&utm=cg](https://loomy.xunfei.cn/?cg_click_id=2056f595-4b32-4372-aa1f-cf23bc9a9689&cgv=j7n6gjje1g&utm=cg)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

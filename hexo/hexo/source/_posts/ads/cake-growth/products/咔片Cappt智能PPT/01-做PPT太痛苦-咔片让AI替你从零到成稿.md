@@ -195,6 +195,8 @@ AI不是只能生成PPT，还能帮你**优化文案**：
 ---
 
 顺便说一句，我的AI编程实战课...
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 我是晚枫（Wayne Liu），关注我，带你一起玩AI！

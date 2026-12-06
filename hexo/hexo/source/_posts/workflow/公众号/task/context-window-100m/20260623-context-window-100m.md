@@ -97,6 +97,8 @@ Claude、ChatGPT 等都已经支持跨对话的"记忆"功能。开启后，AI �
 4. AIHOT 永久页：https://aihot.virxact.com/items/context-window-100m
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI 很好用。**
 

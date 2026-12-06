@@ -186,6 +186,8 @@ SpeedAI让我看到了一种可能性：**用AI辅助写作，但不要让AI成�
 👉 [点击这里试试SpeedAI：https://speedai.com/?utm=cg&cgv=3mnz8wjno1](https://speedai.com/?utm=cg&cgv=3mnz8wjno1)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

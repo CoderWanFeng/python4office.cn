@@ -282,3 +282,7 @@ cd wanfeng-skills/skills/aihot-topic-selector
 - [OpenAI正在疯狂招人！721个岗位在招，非技术也能加入（附中文报名攻略）](https://mp.weixin.qq.com/s/oNpRBeNo-OAFXLMb_xf5Hw)
 - [GitHub 2万星的开源神器：一个接口薅26家免费AI额度，但其中88个模型来路不明](https://mp.weixin.qq.com/s/SAzlEdE6_E83K0fkWjk88g)
 - [别花钱买大模型了！OpenAI 开源了 gpt-oss，16G 内存就能跑](https://mp.weixin.qq.com/s/H_l-BJkzyLvw39KOYHMxcw)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

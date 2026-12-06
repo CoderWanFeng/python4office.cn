@@ -243,3 +243,5 @@ ChatGPT 桌面端允许你置顶（pin）对话并创建 worktree。如果你用
 - [一共 600 美元！免费使用 6 个月 CodeX Pro](https://mp.weixin.qq.com/s/TVNl4jjJvO-kfOw1sk2Qsg)
 
 ![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

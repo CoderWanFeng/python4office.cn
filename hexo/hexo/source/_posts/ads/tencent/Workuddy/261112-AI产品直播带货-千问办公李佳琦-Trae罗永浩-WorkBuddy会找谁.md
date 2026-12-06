@@ -277,3 +277,7 @@ WorkBuddy 是全场景 AI 办公工作台，用户是职场人、创作者、开
 - [我做了个「晚枫数字人」Skill：不会剪辑，也能做自己的数字人视频](https://www.python4office.cn/ads/ai/tools/晚枫数字人/20261110-我做了个晚枫数字人skill-不会剪辑也能做自己的口播视频/)
 - [国产 AI 越来越聪明，但作为程序员，我却不知道该买哪个](https://www.python4office.cn/ads/ai/20260427-programmer-confused-by-ai-choices/)
 - [一站式对比各家 Token Plan](https://www.python-office.com/token/)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

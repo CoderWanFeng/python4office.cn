@@ -210,6 +210,8 @@ Seko支持一键生成最多50个分镜（标准会员）。你可以一次性�
 - [一共600美元！免费使用6个月CodeX Pro](https://mp.weixin.qq.com/s/TVNl4jjJvO-kfOw1sk2Qsg)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

@@ -154,6 +154,8 @@ V3出来后，很多人问我：
 如果你也想体验最新的DeepSeek大模型，
 
 👉 [点击这里9.9元体验火山引擎DeepSeek： https://volcengine.cgref.cn/s/omklvl7n4d](https://volcengine.cgref.cn/s/omklvl7n4d)
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

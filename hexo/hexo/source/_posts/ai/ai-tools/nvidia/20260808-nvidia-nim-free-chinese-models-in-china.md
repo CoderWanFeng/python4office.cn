@@ -179,4 +179,4 @@ NVIDIA 官方把免费 API 端点定位在学习、研究、开发和原型验�
 - [别再乱选大模型了！小白也能看懂的好坏判断指南](https://mp.weixin.qq.com/s/uPAJewJ-YeRnESEAAwLlkw)
 - [参考文章：英伟达“掀桌子”了！60+大模型全部免费](https://mp.weixin.qq.com/s/EpomUD2IQ_ulMv78v_w37A)
 
-
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

@@ -284,3 +284,7 @@ A：去 GitHub 提 Issue 或 PR：https://github.com/CoderWanFeng/wanfeng-skills
 - [晚枫开源管家 · SkillHub 发布页：https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper](https://skillhub.cn/skills/user_bf8c5b73/wanfeng-opensource-housekeeper)
 - [晚枫开源管家 · GitHub 源码：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper)
 - [晚枫开源管家 · AtomGit 源码镜像：https://atomgit.com/CoderWanFeng1/wanfeng-skills/tree/main/skills/opensource-housekeeper](https://atomgit.com/CoderWanFeng1/wanfeng-skills/tree/main/skills/opensource-housekeeper)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

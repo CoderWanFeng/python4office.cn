@@ -314,6 +314,8 @@ GLM-5.2和Claude Opus 4.8的差距，
 💡 订阅时输入邀请码 **GF2QJX3V** 享受优惠
 
 💡 现在订阅叠加9.5折，低至9.4元/月
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

@@ -247,3 +247,7 @@ Agent Mail 的出现，让 Agent 终于有了自己专属的"通讯地址"。
 赶紧去体验吧，相信你用完之后，会和我一样感慨——
 
 **QQ 邮箱团队这一波，是真的懂 Agent。**
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

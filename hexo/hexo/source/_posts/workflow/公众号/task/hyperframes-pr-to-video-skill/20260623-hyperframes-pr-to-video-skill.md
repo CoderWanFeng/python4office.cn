@@ -107,6 +107,8 @@ video = skill.run(pr_url="https://github.com/your-repo/pull/123")
 - pr-to-video技能文档：https://hyperframes.heygen.com/docs/skills/pr-to-video
 
 **互动问题**：你们团队最重复的工作是什么？有没有想过用Skill自动化？
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 科技不高冷，AI很好用。我是程序员晚枫，关注我，透过热点，拆解AI知识。
 

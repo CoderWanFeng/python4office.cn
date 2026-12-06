@@ -121,6 +121,8 @@ cover: https://images.unsplash.com/photo-1611162600?w=1200&auto=format&fit=crop
 - 国产模型对比：[superclueai.com](https://www.superclueai.com)
 
 **互动问题**：你们团队现在用的是什么大模型？选型的标准是什么？
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 科技不高冷，AI 很好用。我是程序员晚枫，关注我，下次讲模型调优的具体方法。
 

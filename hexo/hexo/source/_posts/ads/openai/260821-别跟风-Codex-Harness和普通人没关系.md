@@ -253,3 +253,7 @@ Codex Harness 是 OpenAI 给开发者做的"智能体基础设施"。
 - [OpenAI 开源 gpt-oss，16G 内存就能跑](https://mp.weixin.qq.com/s/uPAJewJ-YeRnESEAAwLlkw)
 - [OpenAI 突然发福利：6 个月 Pro 限时 0 元！开源人申请攻略](https://mp.weixin.qq.com/s/ilvNENMEiPy2uEYyDflvQA)
 - [AI 圈公开的秘密：DeepSeek V4 Flash 可以免费用](https://mp.weixin.qq.com/s/KNTw9mCUcTMzcPIwNkgPVg)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

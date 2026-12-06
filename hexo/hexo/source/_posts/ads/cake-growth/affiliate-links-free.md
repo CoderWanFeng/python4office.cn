@@ -91,4 +91,6 @@ AI换装：https://www.aliyun.com/solution/tech-solution/ai-goods-image-generate
 
 AI PPT转视频：https://www.aliyun.com/solution/tech-solution/ai-for-ppt-to-video?scm=20140722.X_data-2066149dd5d311d66570._.V_1&source=5176.29345612&userCode=t6duaoe1
 
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
 
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

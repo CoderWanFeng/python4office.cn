@@ -180,6 +180,8 @@ MiniMax 这次开源的是 **H3-Base**，也就是生成画面和声音的主网
 👉 [点击这里下载 LibTV 桌面端： https://libtv.cgref.cn/s/9omkl4jn4d](https://libtv.cgref.cn/s/9omkl4jn4d)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 我是晚枫（Wayne Liu），关注我，带你一起玩AI！

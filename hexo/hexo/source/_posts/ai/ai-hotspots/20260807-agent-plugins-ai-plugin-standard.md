@@ -185,3 +185,5 @@ Agent Plugins 1.0.0 目前只统一两类公共组件：Skills 和 MCP 服务。
 - [Codex入门指南，从零基础到实战，看这一篇就够了！](https://mp.weixin.qq.com/s/ilvNENMEiPy2uEYyDflvQA)
 - [OpenAI内部分享：不懂技术怎么用好AI？附Codex官方教程](https://mp.weixin.qq.com/s/x8dvcdf1aUIGhuI_YvzlpA)
 - [OpenCode入门指南，从零基础到实战，看这一篇就够了！](https://mp.weixin.qq.com/s/RoqlepeGRzDNOiDJkg7jKw)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

@@ -146,6 +146,8 @@ cover: https://images.unsplash.com/photo-1611162600?w=1200&auto=format&fit=crop
 你们在使用AI工具时，有没有遇到过需要退费的情况？
 
 是怎么解决的？欢迎在评论区分享你的经验。
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

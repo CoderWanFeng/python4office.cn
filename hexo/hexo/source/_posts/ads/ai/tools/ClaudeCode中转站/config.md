@@ -87,3 +87,7 @@ claude --model claude-sonnet-5   # 启动时指定，单次会话最稳
 - Key 一旦在聊天/截图里明文出现，视为泄露 → 去平台轮换 Key，旧 Key 作废。
 - `settings.json` 含 Key，不要提交到 Git（加进 `.gitignore`）。
 - 验证：重开终端 → `claude` → 问一句能正常回复即成功。
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

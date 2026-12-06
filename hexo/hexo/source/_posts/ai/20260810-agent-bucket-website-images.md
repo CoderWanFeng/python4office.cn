@@ -124,3 +124,7 @@ for img in Path("./images").glob("*.*"):
 1. 个人网站图片别长期依赖第三方图床，失效是概率问题，早晚遇到
 2. Agent Bucket 的 Space 结构适合"多内容/多用途"场景，秒传去重和内容检索是实际省事的功能
 3. S3 兼容让迁移成本很低，改 endpoint 就能接入，值得花一个下午试一次
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

@@ -243,6 +243,8 @@ MiniMax M3这种级别的模型，放在别的平台，要么按月收费，要�
 - [分享一个免费用MiniMax M3的方法](https://mp.weixin.qq.com/s/aJwE0vtht-FpMNNMO4ETAg)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

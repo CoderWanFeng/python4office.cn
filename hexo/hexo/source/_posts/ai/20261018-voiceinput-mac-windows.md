@@ -156,3 +156,7 @@ Mac 用户和 Windows 用户都能用。
 ## 相关阅读
 
 - [我熬了一晚上，用Trae做了一个永久免费的语音输入工具](https://www.python4office.cn/%E6%88%91%E7%86%AC%E4%BA%86%E4%B8%80%E6%99%9A%E4%B8%8A%EF%BC%8C%E7%94%A8Trae%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9%E7%9A%84%E8%AF%AD%E9%9F%B3%E8%BE%93%E5%85%A5%E5%B7%A5%E5%85%B7/)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

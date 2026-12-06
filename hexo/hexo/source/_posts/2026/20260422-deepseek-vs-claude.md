@@ -160,3 +160,7 @@ Claude涨价了，DeepSeek崛起了。
 更多内容：[DeepSeek-V3 vs GPT-4o vs Claude 3.5深度对比](https://www.python4office.cn/tech/comparison/20260421-deepseek-vs-gpt-vs-claude/)
 
 更多AI编程内容，欢迎访问我的网站：https://www.python4office.cn/
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

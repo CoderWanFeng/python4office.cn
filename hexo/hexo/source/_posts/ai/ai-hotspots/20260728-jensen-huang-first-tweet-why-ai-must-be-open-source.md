@@ -124,3 +124,5 @@ AI 也一样。Meta 把 Llama 开源后，有人拿它做客服，有人拿它�
 - [公开信原文 PDF：Open Weights and American AI Leadership（NVIDIA）](https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf)
 - [钛媒体：黄仁勋开通X账号首日发公开信，25家科技企业联署](https://www.tmtpost.com/nictation/8079587.html)
 - [MIT科技评论中文版：黄仁勋人生首条推文力挺开源，"Kimi恐慌"成为风暴眼](https://www.mittrchina.com/news/detail/16688)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

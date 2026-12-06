@@ -40,7 +40,7 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261117-hy4f
 
 > 如果你是其他AI工具，也可以直接去用，因为**技能就是一个文件夹**——SKILL.md 加参考文档加脚本，Claude Code、Cursor 这类能加载 Skill 的工具，把下面这个链接放进去就能用。
 
-**GitHub 源码**：[晚枫自动剪辑 mograph：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/mograph](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/mograph)
+**GitHub 源码**：[晚枫自动剪视频 mograph：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/mograph](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/mograph)
 
 ### 在 WorkBuddy 里，我到底用了什么
 
@@ -52,11 +52,11 @@ WorkBuddy 里找东西，认准三栏：**专家、技能、连接器。** 我�
 
 *图：WorkBuddy 技能广场搜索「晚枫」· 来源：WorkBuddy 界面截图*
 
-搜「晚枫」，出来一排我做的技能。剪视频这个叫**「晚枫自动剪辑」**，代码名 mograph，下载七十多。
+搜「晚枫」，出来一排我做的技能。剪视频这个叫**「晚枫自动剪视频」**，代码名 mograph，下载七十多。
 
-![晚枫自动剪辑技能详情页](https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261117-wb-skill-detail.jpg)
+![晚枫自动剪视频技能详情页](https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261117-wb-skill-detail.jpg)
 
-*图：晚枫自动剪辑技能详情页 · 来源：WorkBuddy 界面截图*
+*图：晚枫自动剪视频技能详情页 · 来源：WorkBuddy 界面截图*
 
 详情页右上角三个按钮：**去试试、分享、更多**。点「去试试」，它会直接把技能拉进对话框。
 
@@ -240,3 +240,5 @@ AI 干的那部分，是普通人做不到、也不愿意做的：**它不会累
 - [免费领取 WorkBuddy 3万积分，教程来了！](https://mp.weixin.qq.com/s/hNQTFuzF0v34D1n2LvigPg)
 
 ![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

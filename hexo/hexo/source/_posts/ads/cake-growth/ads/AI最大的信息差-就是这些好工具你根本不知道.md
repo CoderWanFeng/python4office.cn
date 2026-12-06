@@ -144,6 +144,8 @@ AI这东西，**不是你不够聪明，而是你不知道有哪些好工具。*
 https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUzNTc5NjA4NQ==&action=getalbum&album_id=4524810332003057665
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

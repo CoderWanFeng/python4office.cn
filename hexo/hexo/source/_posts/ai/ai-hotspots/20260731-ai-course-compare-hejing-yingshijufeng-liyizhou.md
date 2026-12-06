@@ -208,3 +208,5 @@ AI是放大器，不是印钞机。你本身有能力，AI能让你的能力放�
 - [作者李博杰个人博客](https://01.me/)
 - [何静老师B站主页（北航副教授）](https://space.bilibili.com/382853747)
 - [TrendShift：ai-agent-book 登上 GitHub Trending 数据页](https://trendshift.io/repositories/83370)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

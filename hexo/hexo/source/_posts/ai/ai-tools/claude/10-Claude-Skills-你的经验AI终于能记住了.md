@@ -118,6 +118,8 @@ Skills 的本质，就是一个文件夹里放一份说明文件，用大白话�
 - [腾讯 Hy3 免费使用！顺带管理你的开源项目](https://mp.weixin.qq.com/s/hv6blicZY2OB_1-VDT2kkA)
 
 你最想让 AI 记住你哪项工作习惯？评论区聊聊，我来帮你想想怎么写成头一个技能。
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 我是晚枫（Wayne Liu），关注我，带你一起玩AI！

@@ -261,6 +261,8 @@ ArkClaw帮我省的时间，
 👉 [点击这里订阅火山引擎方舟Agent Plan：https://volcengine.cgref.cn/s/omklvl7n4d](https://volcengine.cgref.cn/s/omklvl7n4d)
 
 💡 现在订阅限时9.9元起，新支持MiniMax-M3与GLM-5.2，加量不加价
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 

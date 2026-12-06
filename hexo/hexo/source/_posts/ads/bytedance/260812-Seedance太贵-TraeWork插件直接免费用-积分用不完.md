@@ -127,5 +127,4 @@ Seedance 2.5 的视频生成能力摆在那里，现在通过 TraeWork 免费用
 - [想靠 AI 短剧赚钱？先把剧本写完：Laper 工作流实测](https://mp.weixin.qq.com/s/1IhE_DTvm20X5tGkwiSbWA)
 - [AI 圈公开的秘密：DeepSeek V4 Flash 可以免费用](https://mp.weixin.qq.com/s/KNTw9mCUcTMzcPIwNkgPVg)
 
-
-
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

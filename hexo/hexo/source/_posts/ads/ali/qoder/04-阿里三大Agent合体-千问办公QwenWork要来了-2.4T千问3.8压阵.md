@@ -181,3 +181,5 @@ Qoder 是阿里 AI 编程产品的牌子，圈子相对小；千问是阿里 AI 
 - [新浪科技：阿里新一代大模型千问3.8将至，正式版预计近期开源](https://finance.sina.com.cn/tech/2026-07-19/doc-iniiirzc3460125.shtml)
 - [智东西：国内AI编程市场第一份成绩单出炉！近50%营收流向阿里](https://m.zhidx.com/p/576330.html)
 - [每日经济新闻：“千问办公”或将登场，AI办公入口之争再升级](https://wap.eastmoney.com/a/202607233819286456.html)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

@@ -127,6 +127,8 @@ Ollama 的聪明之处在于：**它让本地和云端用同一套命令。** �
 - [Ollama Cloud 模型使用指南：https://fernando-nog.netlify.app/ollama-cloud-models-which-one-to-use-for-coding-agents-and-daily-work](https://fernando-nog.netlify.app/ollama-cloud-models-which-one-to-use-for-coding-agents-and-daily-work)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 我是晚枫，关注我，带你一起玩AI！

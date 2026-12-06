@@ -216,3 +216,7 @@ GitHub 上那些项目，很多只是某个人半夜解决了一个让自己头�
 - [wanfeng-skills 仓库首页（全部 Skill）：https://github.com/CoderWanFeng/wanfeng-skills](https://github.com/CoderWanFeng/wanfeng-skills)
 - [WorkBuddy 官网：https://www.workbuddy.cn/](https://www.workbuddy.cn/)
 - [WorkBuddy 官方邀请注册：https://www.workbuddy.cn/events/invite?inviteCode=b1m7bevc9r7ma52y](https://www.workbuddy.cn/events/invite?inviteCode=b1m7bevc9r7ma52y)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

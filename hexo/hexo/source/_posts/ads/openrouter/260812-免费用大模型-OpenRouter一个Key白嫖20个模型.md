@@ -121,6 +121,8 @@ OpenRouter 的角色类似于「大模型界的携程」。它不自己训练模
 - [OpenRouter API 文档：https://openrouter.ai/docs](https://openrouter.ai/docs)
 
 ---
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
 
 **科技不高冷，AI很好用。**
 我是晚枫，关注我，带你一起玩AI！

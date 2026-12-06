@@ -927,3 +927,7 @@ save_image(result, "childrens_book_illustration_2_gpt-image-2.png")
 ## 结语
 
 在本 Notebook 中，我们演示了如何使用 gpt-image 图像生成模型，构建在真实生产环境中站得住脚的高质量、可控的图像生成与编辑工作流。本 Cookbook 强调以**提示词结构、显式约束和小的迭代改动**作为控制写实度、版式、文字准确度和身份保留的主要工具。我们覆盖了生成和编辑两类模式，从信息图、写实摄影、UI 原型、Logo，到翻译、风格迁移、虚拟试穿、合成和光照变换。贯穿所有示例，本 Cookbook 一再强调**清晰区分「什么该改变」与「什么必须保持不变」**，并在每次迭代中重申这些不变项以防止漂移。我们也强调了质量与输入保真度设置如何让你根据用例，在延迟与视觉精度之间做有意的权衡。这些示例共同构成了一份实用、可复现的 playbook，用于在生产的图像工作流中应用 gpt-image 图像生成模型。
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
+
+![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)

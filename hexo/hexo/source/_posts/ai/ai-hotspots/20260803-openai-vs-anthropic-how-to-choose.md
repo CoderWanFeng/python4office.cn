@@ -180,3 +180,5 @@ ChatGPT 和 Claude，你现在更常用哪一个？如果只能留一个，你�
 - [Anthropic：Company：https://www.anthropic.com/company](https://www.anthropic.com/company)
 - [Anthropic：Constitutional AI：https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback)
 - [OpenAI：Preparedness Framework：https://openai.com/index/updating-our-preparedness-framework/](https://openai.com/index/updating-our-preparedness-framework/)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)

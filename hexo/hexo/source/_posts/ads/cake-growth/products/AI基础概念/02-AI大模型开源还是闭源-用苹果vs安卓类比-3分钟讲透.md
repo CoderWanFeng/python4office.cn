@@ -119,3 +119,5 @@ AI 大模型的核心，是一个叫**「模型权重」**的东西。你可以�
 - [对标Fable 5，Qwen3.8-Max参数达2.4T](https://mp.weixin.qq.com/s/RwBuZHOCAQhyQN05HYToYg)
 - [Claude Code 不让用了，但 AI 编程戒不掉？3 个平替续上](https://mp.weixin.qq.com/s/KjyE3Umtc6SBwnQQjXDxPg)
 - [我做了个「开源搭子」skill：零基础也能秒推 GitHub，国内自动切镜像](https://mp.weixin.qq.com/s/V1oSvUbruxXgAUN0uuClVQ)
+
+想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
