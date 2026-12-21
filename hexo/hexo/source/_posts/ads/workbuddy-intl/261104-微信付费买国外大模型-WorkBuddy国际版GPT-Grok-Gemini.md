@@ -137,11 +137,11 @@ categories:
 
 先白嫖，再决定要不要掏钱。顺序对了，钱才花得不冤。
 
+想一起练 AI、交流实战中遇到的问题，可以来我的微信学习群：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)。
+
 **科技不高冷，AI很好用。**
 我是晚枫，关注我，带你一起玩AI。
 
-> 🔗 **相关工具**：[晚枫 AI 学习群](https://python4office.cn/wechat-group/) —— 微信生态里的 AI 学习社群入口。
->
 > 🔗 **相关工具**：[腾讯云 Token Plan](https://curl.qcloud.com/Z9TkzRuj) —— 只打算用国产模型、不想走美元订阅的话，这是另一条订阅入口。
 
 ---
@@ -159,7 +159,5 @@ categories:
 - [免费也分「保质期」：我把白嫖过的渠道按寿命分成了三档](../免费大模型系列/261101-免费也分保质期-白嫖过的渠道按寿命分三档.md)
 - [比白嫖大模型更爽的，是免费用 AI（完整路线图）](../免费大模型系列/260919-比白嫖大模型更爽-免费用AI完整路线图.md)
 - [免费领取 WorkBuddy 3万积分，教程来了！](https://mp.weixin.qq.com/s/hNQTFuzF0v34D1n2LvigPg)
-
-想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
 
 ![免费用AI](https://atomgit.com/api/v5/repos/python4office/hexo-public/raw/free-ai/%E5%85%AC%E4%BC%97%E5%8F%B7banner-%E5%85%8D%E8%B4%B9%E7%94%A8AI%E5%90%88%E9%9B%86.jpg)
