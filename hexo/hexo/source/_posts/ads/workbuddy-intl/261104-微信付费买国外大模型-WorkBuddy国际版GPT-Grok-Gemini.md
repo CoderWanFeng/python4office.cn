@@ -121,7 +121,7 @@ categories:
 2. 首次用 Google / GitHub / X 账号登录；进 Settings → Language 切成简体中文
 3. 想续费用左下角「升级套餐」选微信支付；用模型就点对话框右下角，选完直接开干
 
-> 👉 官方邀请注册入口：[workbuddy.ai/invite?code=C2AAEF9G](https://workbuddy.ai/invite?code=C2AAEF9G)（新人有额外积分）
+> 👉 官方邀请注册入口：[workbuddy.ai/invite?code=C2AAEF9G](https://workbuddy.ai/invite?code=T74RT4KB)（新人有额外积分）
 
 ## 六、照例泼冷水
 

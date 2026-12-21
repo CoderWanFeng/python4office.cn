@@ -49,7 +49,7 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/wb-ai-cover
 
 ## 二、三步上手，比装微信还简单
 
-1. 打开邀请链接 ``https://workbuddy.ai/invite?code=C2AAEF9G`` 注册并下载——Mac 选 Apple Silicon 版，Windows 选 x64
+1. 打开邀请链接 ``https://workbuddy.ai/invite?code=T74RT4KB`` 注册并下载——Mac 选 Apple Silicon 版，Windows 选 x64
 2. 装好启动，用 **Google 或 GitHub 账号**登录
 3. 进主界面，看**右下角**——模型列表就在那儿，想用哪个点哪个
 
@@ -140,13 +140,13 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/wb-ai-cover
 **科技不高冷，AI很好用。**
 我是晚枫，关注我，用上免费大模型。想免费用哪个模型，评论区报编号，我告诉你看第几期。
 
-> 👉 **还没下国际版？点这里用我的邀请链接下载**：[workbuddy.ai/invite?code=C2AAEF9G](https://workbuddy.ai/invite?code=C2AAEF9G)（新人有额外积分）
+> 👉 **还没下国际版？点这里用我的邀请链接下载**：[workbuddy.ai/invite?code=C2AAEF9G](https://workbuddy.ai/invite?code=T74RT4KB)（新人有额外积分）
 
 ---
 
 ### 参考链接
 
-- [WorkBuddy 国际版邀请注册：https://workbuddy.ai/invite?code=C2AAEF9G](https://workbuddy.ai/invite?code=C2AAEF9G)
+- [WorkBuddy 国际版邀请注册：https://workbuddy.ai/invite?code=T74RT4KB](https://workbuddy.ai/invite?code=T74RT4KB)
 - [WorkBuddy 国际版官网：https://www.workbuddy.ai/](https://www.workbuddy.ai/)
 - [WorkBuddy 国际版注册与下载完整教程（腾讯云国际站）：https://www.tencentcloud.com/techpedia/144275](https://www.tencentcloud.com/techpedia/144275)
 - [WorkBuddy 国际版实测，双持打开新世界（人人都是产品经理）：https://www.woshipm.com/ai/6475470.html](https://www.woshipm.com/ai/6475470.html)
