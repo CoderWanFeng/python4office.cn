@@ -290,6 +290,7 @@ permalink: wanfeng-skills/
   - GitHub 开源源码：[打开入口](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/opensource-housekeeper)
   - 注意：推送到 GitHub / AtomGit 等平台需要对应账号与权限；本项目的文章中还提供过 AtomGit 镜像入口，具体以项目 README 为准。
 - **相关文章**：
+  - [免费装1个Skill，AI成本降低一半，适配所有AI](https://www.python4office.cn/wanfeng-opensource-housekeeper-ep2-20261223/)
   - [不会用 GitHub？15 个术语翻译成人话，免费让 AI 带你跑通开源项目](https://www.python4office.cn/ads/ai/tools/%E6%99%9A%E6%9E%AB%E5%BC%80%E6%BA%90%E7%AE%A1%E5%AE%B6/20261117-%E6%99%9A%E6%9E%AB%E5%BC%80%E6%BA%90%E7%AE%A1%E5%AE%B6%E4%B8%8A%E6%9E%B6WorkBuddy-15%E4%B8%AAGitHub%E6%9C%AF%E8%AF%AD%E7%BF%BB%E8%AF%91%E6%88%90%E4%BA%BA%E8%AF%9D/)
   - [不懂代码，也能用好开源：我做了个 Skill，带你挖出 GitHub 的 AI 宝藏](https://www.python4office.cn/ads/ai/tools/%E6%99%9A%E6%9E%AB%E5%BC%80%E6%BA%90%E7%AE%A1%E5%AE%B6/20261112-%E6%99%9A%E6%9E%AB%E5%BC%80%E6%BA%90%E7%AE%A1%E5%AE%B6skill%E4%B8%8A%E7%BA%BFSkillHub-%E5%B8%A6%E5%B0%8F%E7%99%BD%E6%8A%8A%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E7%9C%9F%E6%AD%A3%E7%94%A8%E8%B5%B7%E6%9D%A5/)
   - [我做了个「开源搭子」skill：零基础也能秒推 GitHub，国内自动切镜像](https://www.python4office.cn/ads/tencent/qclaw/20260701-%E5%BC%80%E6%BA%90%E6%90%AD%E5%AD%90skill-%E9%9B%B6%E5%9F%BA%E7%A1%80%E4%B9%9F%E8%83%BD%E7%A7%92%E6%8E%A8GitHub/)
