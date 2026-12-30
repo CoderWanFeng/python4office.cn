@@ -58,15 +58,53 @@ hexo.extend.helper.register('urlNoIndex', function () {
   return prettyUrls(this.url, { trailing_index: false, trailing_html: false })
 })
 
+function jsonLdString(graph) {
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })
+    .replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026')
+    .replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')
+}
+
+function getAuthorName(configuredAuthor, fallback) {
+  return typeof configuredAuthor === 'string'
+    ? configuredAuthor : (configuredAuthor && configuredAuthor.name) || fallback
+}
+
+// 首页 WebSite + Person，数据全部取自站点既有配置与已存在的页面。
+function home_structured_data () {
+  const { config, theme } = this
+  const siteUrl = this.full_url_for('/')
+  const personId = siteUrl + '#person'
+  const sameAs = Object.values(theme.social || {})
+    .map(value => String(value).split('||')[0].trim())
+    .filter(url => /^https?:\/\//.test(url))
+  const person = {
+    '@type': 'Person',
+    '@id': personId,
+    name: String(getAuthorName(config.author, '') || ''),
+    url: siteUrl,
+    sameAs
+  }
+  if (theme.avatar && theme.avatar.img) person.image = this.full_url_for(theme.avatar.img)
+  const website = {
+    '@type': 'WebSite',
+    '@id': siteUrl + '#website',
+    url: siteUrl,
+    name: String(config.title || ''),
+    description: unescapeHTML(this.page_description() || ''),
+    inLanguage: 'zh-CN',
+    publisher: { '@id': personId }
+  }
+  return jsonLdString([website, person])
+}
+
 // 仅输出文章实际元信息，地址复用现有 canonical，不推导或改写 slug。
 hexo.extend.helper.register('page_structured_data', function () {
   const { page, config } = this
+  if (this.is_home()) return home_structured_data.call(this)
   if (!page.__post) return ''
   const canonical = this.urlNoIndex()
   const headline = String(page.title || this._p('no_title'))
-  const configuredAuthor = page.author || config.author
-  const authorName = typeof configuredAuthor === 'string'
-    ? configuredAuthor : (configuredAuthor && configuredAuthor.name) || config.author
+  const authorName = getAuthorName(page.author || config.author, config.author)
   const article = {
     '@type': 'BlogPosting',
     '@id': canonical + '#article',
@@ -93,9 +131,7 @@ hexo.extend.helper.register('page_structured_data', function () {
       { '@type': 'ListItem', position: 2, name: headline, item: canonical }
     ]
   }
-  return JSON.stringify({ '@context': 'https://schema.org', '@graph': [article, breadcrumb] })
-    .replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026')
-    .replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')
+  return jsonLdString([article, breadcrumb])
 })
 
 hexo.extend.helper.register('md5', function (path) {
