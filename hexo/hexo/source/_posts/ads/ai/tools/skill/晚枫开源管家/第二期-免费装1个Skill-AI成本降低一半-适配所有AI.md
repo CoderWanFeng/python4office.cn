@@ -248,7 +248,7 @@ description: 晚枫开源管家第二期：不限于 WorkBuddy，WorkBuddy、Cla
 
 ## 相关阅读
 
-- [下载 5000 多次，「晚枫数字人」我开源了，增加了长视频路线](https://mp.weixin.qq.com/s/WlaRqVkplgkH5_W3kxYMwg)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
 - [用 WorkBuddy 积分免费生成数字人：「晚枫数字人 Skill」发布新版本](https://mp.weixin.qq.com/s/SiIpxiOLsbz1I8gR6cPOFg)
 - [晚枫自动剪视频Pro开源了，还有另外3个视频Skill，直接拿去用！](https://mp.weixin.qq.com/s/jBrraXZFLcX-Cggc-CPbgA)
 - [用Skill还要花Token？盘点5个常见AI问题](https://mp.weixin.qq.com/s/Y16J7vMUVBTqMyp4Rj3k1w)

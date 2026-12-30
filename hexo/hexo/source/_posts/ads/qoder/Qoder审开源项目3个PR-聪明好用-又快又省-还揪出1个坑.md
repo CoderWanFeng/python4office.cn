@@ -449,3 +449,4 @@ Error: User not logged in. Please login using one of the following methods:
 - [千问大模型免费用了！Qoder 里 0 倍率，2 款模型白用](https://mp.weixin.qq.com/s/g0VlTgQUhWU4qh8C-nGClA)
 - [阿里 Qoder 官宣 Ultimate 限时免费](https://mp.weixin.qq.com/s/J8rhzf7JW_42_BTJLJykOQ)
 - [Qoder 免费用，价值 200 美元](https://mp.weixin.qq.com/s?__biz=MzUzNTc5NjA4NQ==&mid=2247507486&idx=1&sn=1a2bc3afa17cc9b1895ab36c886ed6d7&chksm=fbb086703e978a20c4139d4d3e02e97091e6068fd34ad52be5847e6cfcb068779129f107f2e8)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)

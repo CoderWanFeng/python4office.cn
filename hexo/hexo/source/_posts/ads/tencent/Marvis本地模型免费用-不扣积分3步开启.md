@@ -153,7 +153,7 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261201-marv
 
 ## 相关阅读
 
-- [分享Marvis的3个隐藏功能](https://mp.weixin.qq.com/s/xxx)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
 - [Marvis做视频，简单到3步就出片](https://mp.weixin.qq.com/s/xxx)
 - [Marvis会员过期了？用本地模型顶一下](https://www.python4office.cn/ads/ai/tools/marvis/20261201-marvis-local-model/)
 

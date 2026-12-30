@@ -164,3 +164,4 @@ Pro 换了个思路：先做语义分镜，把口播逐句标出锚点——这�
 - [这才是真正的AI剪辑：嘴上说什么，画面就自动出什么！](https://mp.weixin.qq.com/s/YkWp0Y4Fc9sAd7IJp6eRsA)
 - [完成了AI 商单，晚枫自动剪视频Pro又更新：一次出4种格式](https://mp.weixin.qq.com/s/B1gTvYjqoDdM1NohhBTKgg)
 - [晚枫自动剪视频Pro开源了，还有另外3个视频Skill，直接拿去用！](https://mp.weixin.qq.com/s/jBrraXZFLcX-Cggc-CPbgA)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)

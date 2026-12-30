@@ -285,5 +285,5 @@ git clone https://github.com/CoderWanFeng/wanfeng-skills.git
 ## 相关阅读
 
 - [日入 1000 后，我把个人网站开源了，手把手带你实现](https://mp.weixin.qq.com/s/3azwYvNCFoCoinyBhmobZg)
-- [我攒了2年的免费AI用法，做成AI选择器skill免费送你](https://mp.weixin.qq.com/s/QqzbZ4IWCbzt3w1jJkEX8A)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
 - [WorkBuddy 里装个 Skill，帮你挑免费的 AI，实现Token自由](https://mp.weixin.qq.com/s/hyeBohkvd7FQAneoUyYriA)

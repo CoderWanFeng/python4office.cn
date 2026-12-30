@@ -317,6 +317,7 @@ description: WorkBuddy 上线了自己的官方学院（workbuddy.cn/academy）�
 - [WorkBuddy+Kimi K3做PPT，真挺好看的](https://mp.weixin.qq.com/s/gw2gX_QaRiZH-DPB6RC03Q)
 - [WorkBuddy 开发者沙龙重庆第二场：别「问」AI，去「派活」](https://mp.weixin.qq.com/s/ademgQIrsH0MqcX6YeHziQ)
 - [我在WorkBuddy 的AI活动上，多次大喊"请说人话"](https://mp.weixin.qq.com/s/MQoI6EaGrIm9nSYeWe7pPg)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
 
 ---
 

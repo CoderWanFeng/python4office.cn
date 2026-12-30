@@ -193,7 +193,7 @@ cover: https://developer.qcloudimg.com/operation/attachment/900005/20261202-67ad
 
 - [WorkBuddy 开发者沙龙重庆第二场：别「问」AI，去「派活」](https://mp.weixin.qq.com/s/ademgQIrsH0MqcX6YeHziQ)
 - [我在WorkBuddy 的AI活动上，多次大喊"请说人话"](https://mp.weixin.qq.com/s/MQoI6EaGrIm9nSYeWe7pPg)
-- [WorkBuddy 里装个 Skill，帮你挑免费的 AI，实现Token自由](https://mp.weixin.qq.com/s/hyeBohkvd7FQAneoUyYriA)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
 - [WorkBuddy可以免费用！官方自带的本地模型不扣积分，3步开启](https://mp.weixin.qq.com/s/DV58buVKlbmwLebp6kzfOg)
 
 想学 AI 的，现在都可以来：[点击加入 · 晚枫AI学习群](https://mp.weixin.qq.com/s/P_o6azd0AwuraLkQQg6t2Q)
