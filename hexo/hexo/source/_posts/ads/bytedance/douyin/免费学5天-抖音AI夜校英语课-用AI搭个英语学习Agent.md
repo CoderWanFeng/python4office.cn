@@ -168,4 +168,4 @@ cover: https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/261220-douy
 
 - [意外收获，抖音竟然给我发工资了！](https://mp.weixin.qq.com/s/nkxP0HflMWevgwNdyR1_Wg)
 - [小豆邀请码，我从内部拿到了，人人有份！](https://mp.weixin.qq.com/s?__biz=MzUzNTc5NjA4NQ==&mid=2247507417&idx=1&sn=250ce115542fe08c461670512fbca1a3&chksm=fbc40042cc2f60d1993df77142232d4cb78db2c3b5dde5b09de65b95e1867b56ed5d06d25f3d)
-- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)

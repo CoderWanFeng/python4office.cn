@@ -244,4 +244,4 @@ AStudio 这类工作台，省掉的不是你的判断力，是那些来回切换
 - [打工人用Kimi K3做PPT，高端大气能编辑](https://mp.weixin.qq.com/s/rIao4u-9-Pb7TMBGiNwY8Q)
 - [千问办公正式发布，AI办公迎来最强挑战者](https://mp.weixin.qq.com/s/f05PrU-u8TqxILFPBZ7t6A)
 - [OpenAI联合微软、亚马逊等5家大厂联手发布Agent Plugins：AI插件终于要统一了](https://mp.weixin.qq.com/s/halvCFr_nz4zFMnjOCBMKQ)
-- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)

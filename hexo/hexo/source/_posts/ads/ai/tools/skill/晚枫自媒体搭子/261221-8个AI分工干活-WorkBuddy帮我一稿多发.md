@@ -168,5 +168,5 @@ description: 晚枫自媒体搭子在 WorkBuddy 里用 8 个 AI 角色分工，�
 ## 相关阅读
 
 - [用Skill还要花Token？盘点5个常见AI问题](https://mp.weixin.qq.com/s/Y16J7vMUVBTqMyp4Rj3k1w)
-- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)
 - [跑通了！我的AI自动剪视频Skill可以接单赚钱了，以后不用熬夜了](https://mp.weixin.qq.com/s/0CdoTTp5fXtkG7-xnJ3uSg)

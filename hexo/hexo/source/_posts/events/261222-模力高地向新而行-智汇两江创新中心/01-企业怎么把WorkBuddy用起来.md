@@ -294,4 +294,4 @@ description: 12 月 22 日重庆「模力高地 向新而行」WorkBuddy AI 产�
 - [WorkBuddy开发者沙龙重庆第三场：数字员工从一句话到交付：https://www.python4office.cn/events/ai-offline-events/20261213-WorkBuddy开发者沙龙-重庆站第三场-活动总结/](https://www.python4office.cn/events/ai-offline-events/20261213-WorkBuddy开发者沙龙-重庆站第三场-活动总结/)
 - [WorkBuddy 开发者沙龙重庆第二场：我的活能交给 AI 吗？：https://www.python4office.cn/events/ai-offline-events/20261114-WorkBuddy开发者沙龙-重庆站第二场-活动总结/](https://www.python4office.cn/events/ai-offline-events/20261114-WorkBuddy开发者沙龙-重庆站第二场-活动总结/)
 - [重庆第二场WorkBuddy沙龙：一起学着让AI干活：https://www.python4office.cn/events/ai-offline-events/20261114-WorkBuddy开发者沙龙-重庆站-第二场预告/](https://www.python4office.cn/events/ai-offline-events/20261114-WorkBuddy开发者沙龙-重庆站-第二场预告/)
-- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)

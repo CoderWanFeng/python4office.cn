@@ -142,6 +142,6 @@ description: WorkBuddy Code 5.0 实测：右下角切到限时免费的混元 Hy
 ## 相关阅读
 
 - [腾讯Hy4：发布了是真的，免费用也是真的](https://mp.weixin.qq.com/s/y9ch3zNnVITPxdW_dnjKHA)
-- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)
 - [WorkBuddy可以免费用！官方自带的本地模型不扣积分，3步开启](https://mp.weixin.qq.com/s/DV58buVKlbmwLebp6kzfOg)
 - [WorkBuddy 里装个 Skill，帮你挑免费的 AI，实现Token自由](https://mp.weixin.qq.com/s/hyeBohkvd7FQAneoUyYriA)

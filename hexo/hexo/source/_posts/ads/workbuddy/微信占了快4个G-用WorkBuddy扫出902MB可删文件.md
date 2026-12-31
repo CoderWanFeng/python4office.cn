@@ -184,4 +184,4 @@ Windows 上的微信目录路径不一样，但思路一样：告诉它微信文
 
 - [WorkBuddy可以免费用！官方自带的本地模型不扣积分，3步开启](https://mp.weixin.qq.com/s/DV58buVKlbmwLebp6kzfOg)
 - [免费领取 WorkBuddy 3万积分，教程来了！](https://mp.weixin.qq.com/s/hNQTFuzF0v34D1n2LvigPg)
-- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)

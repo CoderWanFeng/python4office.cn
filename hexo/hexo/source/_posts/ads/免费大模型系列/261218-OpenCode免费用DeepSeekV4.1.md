@@ -141,4 +141,4 @@ npm install -g @opencode/cli
 - [AI 圈公开的秘密：DeepSeek V4 Flash 可以免费用](https://mp.weixin.qq.com/s/KNTw9mCUcTMzcPIwNkgPVg)
 - [分享一个免费用DeepSeek V4 Flash的方法](https://mp.weixin.qq.com/s/tI3W13T1-MvYbSYn3vAQGA)
 - [其实GPT可以免费用，16G内存就能跑](https://mp.weixin.qq.com/s/AAFd4UvkxvlN_ahWs1CAJQ)
-- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzI2Nzg5MjgyNg==&action=getalbum&album_id=4586425053705060352#wechat_redirect)
+- [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)
