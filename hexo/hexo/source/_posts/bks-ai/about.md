@@ -168,6 +168,8 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&
 
 | 时间 | 地点 | 活动与角色 | 链接 |
 |------|------|-----------|------|
+| 2026.12.31 | 重庆 · 大石坝雨枫书馆 | 回望 2026 · AI 跨年夜 Fireside Chat —— 白开水 AI 社区作为生态合作伙伴，晚枫任特邀主持；3 份年度切片 + 两轮炉边对话，限 35 席 | [活动预告](https://mp.weixin.qq.com/s/0Z3P0xPIfvo28RHtNlUSVA) |
+| 2026.12.27 | 北京 · 中关村展示中心会议中心 | 2026 腾讯云架构师年度峰会「万象更新，自有章法」—— 晚枫在「百花深处」平行论坛分享《技术人做自媒体：我的 40 万粉丝是怎么来的》兼圆桌嘉宾，昭意一起参加；晚枫入选星盟 2026 年度城市合伙人并获年度卓越口碑奖 | [活动预告](https://mp.weixin.qq.com/s/Cn7kEfDZ_Km-DSHMxF3_Wg) · [现场记录](https://www.python4office.cn/events/20261227-腾讯云架构师年度峰会-北京/) |
 | 2026.11.14 | 重庆 · 高科太阳座 12 楼 | WorkBuddy 开发者沙龙·重庆第二场「创意智能体共创营」—— 晚枫出品人致辞、昭意主持 | [活动总结](https://www.python4office.cn/events/ai-offline-events/20261114-WorkBuddy开发者沙龙-重庆站第二场-活动总结/) · [官方页](https://cloud.tencent.com/developer/salon/salon-2570) |
 | 2026.10.24 | 成都 · 天府长岛数字文创园 | 首场成都市人工智能生态大会暨 2026 腾讯云西部架构师峰会 —— 晚枫主持「少年游」亲子 AI 会场（五个平行会场之一） | [现场回顾](https://www.python4office.cn/events/20261024-腾讯云西部架构师峰会-成都/01-我主持的少年游会场-孩子上台讲AI/) · [中国日报报道](https://sc.chinadaily.com.cn/a/202610/25/WS6addecbee4b09a165c791593.html) |
 | 2026.10.17 | 重庆 · 高科太阳座 12 楼 | WorkBuddy 开发者沙龙·重庆首场（101 人报名，桌子差点没保住）—— 晚枫出品人致辞、昭意主持 | [现场回顾](https://www.python4office.cn/events/ai-offline-events/20261017-WorkBuddy开发者沙龙-重庆站-现场回顾/) · [官方页](https://cloud.tencent.com/developer/salon/salon-2525) |
