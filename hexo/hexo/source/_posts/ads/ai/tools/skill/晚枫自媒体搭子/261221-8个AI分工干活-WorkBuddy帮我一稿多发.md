@@ -171,4 +171,4 @@ description: 晚枫自媒体搭子在 WorkBuddy 里用 8 个 AI 角色分工，�
 - [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)
 - [跑通了！我的AI自动剪视频Skill可以接单赚钱了，以后不用熬夜了](https://mp.weixin.qq.com/s/0CdoTTp5fXtkG7-xnJ3uSg)
 
-*本文由晚枫写作搭子写作，标题、配图、结构、排版均由它完成。*
+*本文由[晚枫写作搭子skill：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-writing-partner](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-writing-partner)写作，标题、配图、结构、排版均由它完成。*

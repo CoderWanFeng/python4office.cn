@@ -180,5 +180,5 @@ Windows 走系统自带的 PowerShell，不用额外装东西。它认的客户�
 - [学 AI 需要好电脑？就像说"聊天需要好手机"一样荒唐](https://mp.weixin.qq.com/s?__biz=MzUzNTc5NjA4NQ==&mid=2247505411&idx=1&sn=5acf3001593dabbc1270a31399b6bcf5&chksm=fa829619cdf51f0f45b9b88da147ddd0385c6984bcf16644b9716465f247f915d3d1243ca542)
 - [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)
 
-*本文由晚枫写作搭子写作，标题、配图、结构、排版均由它完成。*
+*本文由[晚枫写作搭子skill：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-writing-partner](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-writing-partner)写作，标题、配图、结构、排版均由它完成。*
 

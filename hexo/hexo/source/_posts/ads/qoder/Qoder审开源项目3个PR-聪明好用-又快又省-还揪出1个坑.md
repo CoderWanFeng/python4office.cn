@@ -451,4 +451,4 @@ Error: User not logged in. Please login using one of the following methods:
 - [Qoder 免费用，价值 200 美元](https://mp.weixin.qq.com/s?__biz=MzUzNTc5NjA4NQ==&mid=2247507486&idx=1&sn=1a2bc3afa17cc9b1895ab36c886ed6d7&chksm=fbb086703e978a20c4139d4d3e02e97091e6068fd34ad52be5847e6cfcb068779129f107f2e8)
 - [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)
 
-*本文由晚枫写作搭子写作，标题、配图、结构、排版均由它完成。*
+*本文由[晚枫写作搭子skill：https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-writing-partner](https://github.com/CoderWanFeng/wanfeng-skills/tree/main/skills/wanfeng-writing-partner)写作，标题、配图、结构、排版均由它完成。*
