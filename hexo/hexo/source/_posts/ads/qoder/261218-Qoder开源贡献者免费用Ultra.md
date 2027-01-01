@@ -205,3 +205,5 @@ PR 可以理解成「把我的修改交给项目负责人看」；合并，就�
 - [千问大模型免费用了！Qoder 里 0 倍率，2 款模型白用](https://mp.weixin.qq.com/s/g0VlTgQUhWU4qh8C-nGClA)
 - [你遇到的大多数问题，都是 AI 不够聪明](https://mp.weixin.qq.com/s/Wr0EYC8mk28KcNu4LsU3Dw)
 - [30讲AI视频+数字人实战课，零基础也能学](https://mp.weixin.qq.com/s/VoULSYCOVP_ftafJPLcGcQ)
+
+*本文由晚枫写作搭子写作，标题、配图、结构、排版均由它完成。*
