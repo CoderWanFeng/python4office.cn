@@ -60,7 +60,7 @@ cover: https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&
 > **excel生成模拟数据**: 
 > - 大家可以先看一下下面的excel截图，包含了人名和对应的公司和电话，是不是看起来很真实，但其实这些数据都是我们生成的模拟数据。
 > - 只需要一行代码，大家就可以实现如此炫酷的功能。
-> - ![项目截图](./images/fakedata.png)
+> - ![项目截图](https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/fakedata.png)
 ## 2. 使用说明
 #### 下载python-office
 只需要下面这一条命令，就可以自动下载和安装python-office
