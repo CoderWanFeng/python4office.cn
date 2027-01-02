@@ -60,7 +60,7 @@ Today we introduce one of the features of this library:
 > **Excel Generate Mock Data**:
 > - You can see the Excel screenshot below, containing names and corresponding companies and phone numbers. Doesn't it look real? But actually, all this data is mock data we generated.
 > - With just one line of code, you can implement this cool feature.
-> - ![Project Screenshot](./images/fakedata.png)
+> - ![Project Screenshot](https://raw.githubusercontent.com/CoderWanFeng/img-cdn/master/fakedata.png)
 ## 2. Usage Instructions
 #### Download python-office
 Only one command is needed to automatically download and install python-office
